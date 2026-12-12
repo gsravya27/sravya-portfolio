@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Gullapalli Sravya, Computer Science Engineering student and aspiring software developer." />
+  <title>Gullapalli Sravya | Developer Portfolio</title>
+  <style>
+    :root {
+      --bg: #090b16; --panel: #111528; --panel2: #151b33;
+      --text: #f4f5ff; --muted: #a8aec8; --purple: #a78bfa;
+      --blue: #60a5fa; --line: rgba(180,190,255,.14);
+    }
+    * { box-sizing: border-box; scroll-behavior: smooth; }
+    body {
+      margin: 0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+      background: radial-gradient(circle at 80% 5%, rgba(96,165,250,.13), transparent 28%),
+                  radial-gradient(circle at 10% 20%, rgba(167,139,250,.14), transparent 30%), var(--bg);
+      color: var(--text); line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1100px, 90%); margin: auto; }
+    header { position: sticky; top: 0; z-index: 10; background: rgba(9,11,22,.82); backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
+    nav { min-height: 70px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { font-weight: 800; letter-spacing: .4px; }
+    .brand span { color: var(--purple); }
+    .navlinks { display: flex; flex-wrap: wrap; gap: 22px; color: var(--muted); font-size: .92rem; }
+    .navlinks a:hover { color: var(--text); }
+    .hero { min-height: 590px; display: grid; align-items: center; padding: 90px 0 75px; }
+    .eyebrow { color: var(--purple); font-weight: 700; letter-spacing: 2px; text-transform: uppercase; font-size: .78rem; }
+    h1 { font-size: clamp(2.7rem, 7vw, 5.2rem); line-height: 1.06; letter-spacing: -2.5px; margin: 18px 0; }
+    h1 .gradient { background: linear-gradient(90deg, var(--purple), var(--blue)); -webkit-background-clip: text; color: transparent; }
+    .hero p { max-width: 650px; color: var(--muted); font-size: 1.1rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 30px; }
+    .btn { padding: 12px 19px; border-radius: 10px; font-weight: 700; border: 1px solid var(--line); transition: .2s; }
+    .btn.primary { background: linear-gradient(100deg, #8b5cf6, #3b82f6); border: 0; }
+    .btn:hover { transform: translateY(-3px); }
+    section { padding: 76px 0; }
+    .section-kicker { color: var(--purple); text-transform: uppercase; letter-spacing: 2px; font-size: .75rem; font-weight: 800; }
+    h2 { font-size: clamp(1.9rem, 4vw, 2.7rem); margin: 8px 0 28px; letter-spacing: -1px; }
+    .about-grid, .contact-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 22px; }
+    .card { background: linear-gradient(145deg, rgba(21,27,51,.94), rgba(15,19,37,.94)); border: 1px solid var(--line); border-radius: 18px; padding: 25px; }
+    .card p { color: var(--muted); margin-bottom: 0; }
+    .facts { display: grid; gap: 12px; }
+    .fact { padding: 15px 17px; background: rgba(255,255,255,.025); border: 1px solid var(--line); border-radius: 12px; }
+    .fact strong { display: block; font-size: .85rem; color: var(--muted); font-weight: 600; }
+    .fact span { font-weight: 700; }
+    .chips { display: flex; flex-wrap: wrap; gap: 11px; }
+    .chip { background: rgba(167,139,250,.1); border: 1px solid rgba(167,139,250,.25); color: #ded5ff; padding: 9px 14px; border-radius: 999px; font-size: .92rem; }
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .project { min-height: 225px; display: flex; flex-direction: column; }
+    .project .tag { color: var(--blue); font-size: .78rem; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; }
+    .project h3 { font-size: 1.25rem; margin: 9px 0 5px; }
+    .project p { color: var(--muted); margin: 0 0 18px; }
+    .project a { color: var(--purple); font-weight: 700; margin-top: auto; }
+    .cert-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 13px; }
+    .cert { padding: 17px 19px; border-radius: 13px; border: 1px solid var(--line); background: rgba(255,255,255,.025); }
+    .cert span { color: var(--muted); font-size: .9rem; display: block; }
+    .contact-link { display: inline-block; color: var(--purple); font-weight: 700; overflow-wrap: anywhere; }
+    footer { border-top: 1px solid var(--line); color: var(--muted); padding: 25px 0; font-size: .9rem; text-align: center; }
+    @media (max-width: 720px) {
+      nav { align-items: flex-start; padding: 17px 0; flex-direction: column; }
+      .navlinks { gap: 12px 17px; }
+      .hero { min-height: 500px; padding-top: 65px; }
+      .about-grid, .contact-grid, .grid, .cert-list { grid-template-columns: 1fr; }
+      section { padding: 58px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap">
+      <a class="brand" href="#home">Sravya<span>.</span></a>
+      <div class="navlinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+        <a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#certifications">Certificates</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="home">
+      <div>
+        <div class="eyebrow">Computer Science Engineering Student</div>
+        <h1>Hi, I'm <span class="gradient">Gullapalli Sravya.</span></h1>
+        <p>I’m a CSE student who enjoys learning by building. I’m exploring software development, problem-solving, and AI-powered solutions—and looking forward to turning ideas into useful projects.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">Explore my projects</a>
+          <a class="btn" href="mailto:gsravya2701@gmail.com">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-kicker">A little about me</div><h2>Curious mind. Builder mindset.</h2>
+        <div class="about-grid">
+          <div class="card">
+            <p>I’m pursuing a B.Tech in Computer Science and Engineering at G. Narayanamma Institute of Technology and Science (GNITS), Hyderabad. I’m strengthening my programming fundamentals and data-structures skills while working on practical projects. I enjoy collaborating, participating in hackathons, and learning technologies that help solve real-world problems.</p>
+          </div>
+          <div class="facts">
+            <div class="fact"><strong>Education</strong><span>B.Tech — Computer Science & Engineering</span></div>
+            <div class="fact"><strong>College</strong><span>GNITS, Hyderabad</span></div>
+            <div class="fact"><strong>Current focus</strong><span>Java · Python · DSA · Web Development · AI/ML</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <div class="section-kicker">What I'm learning</div><h2>Skills & technologies</h2>
+        <div class="card">
+          <div class="chips">
+            <span class="chip">C</span><span class="chip">Java</span><span class="chip">Python</span>
+            <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span>
+            <span class="chip">Data Structures & Algorithms</span><span class="chip">Oracle SQL</span>
+            <span class="chip">JDBC</span><span class="chip">Git & GitHub</span>
+          </div>
+          <p style="margin-top:18px">I’m continuously improving these skills through coursework, coding practice, and project work.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-kicker">Things I've worked on</div><h2>Featured projects</h2>
+        <div class="grid">
+          <article class="card project">
+            <div class="tag">AI · Linux · Hackathon</div>
+            <h3>SafeLinux</h3>
+            <p>An AI-assisted command safety concept that compares a user's intended task with a typed Linux command, flags risky or mismatched commands, and suggests safer alternatives.</p>
+            <a href="https://github.com/gsravya27" target="_blank" rel="noreferrer">View GitHub profile ↗</a>
+          </article>
+          <article class="card project">
+            <div class="tag">Java · JDBC · Oracle DB</div>
+            <h3>Medical Expense Tracker</h3>
+            <p>A desktop application concept for recording and organizing medical expenses, with user accounts, categories, and expense reports.</p>
+            <a href="https://github.com/gsravya27/Medical-Expense-Tracker" target="_blank" rel="noreferrer">View project on GitHub ↗</a>
+          </article>
+          <article class="card project">
+            <div class="tag">Research · Google Forms</div>
+            <h3>Jobs of Tomorrow — AI Impact</h3>
+            <p>A student survey project exploring awareness of how AI may influence future careers, job opportunities, and required skills.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="achievements">
+      <div class="wrap">
+        <div class="section-kicker">Milestones & participation</div><h2>Achievements</h2>
+        <div class="cert-list">
+          <div class="cert"><strong>LeetCode 50 Days Badge</strong><span>Awarded to the top 6.9% of LeetCode users solving problems 50+ days in 2026.</span></div>
+          <div class="cert"><strong>SSM Hackathon — C-DAC</strong><span>Participated with the Medical Expense Tracker project.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications">
+      <div class="wrap">
+        <div class="section-kicker">Learning along the way</div><h2>Certifications</h2>
+        <div class="cert-list">
+          <div class="cert"><strong>Database Management System</strong><span>Infosys Springboard</span></div>
+          <div class="cert"><strong>Responsive Web Design Certification</strong><span>freeCodeCamp</span></div>
+          <div class="cert"><strong>Git & GitHub</strong><span>ExcelR</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="section-kicker">Let's connect</div><h2>Have an idea or opportunity?</h2>
+        <div class="card contact-grid">
+          <div><p style="margin-top:0;color:var(--muted)">I’m open to connecting with fellow students, developers, and hackathon teams. Feel free to reach out.</p></div>
+          <div class="facts">
+            <div class="fact"><strong>Email</strong><a class="contact-link" href="mailto:gsravya2701@gmail.com">gsravya2701@gmail.com</a></div>
+            <div class="fact"><strong>GitHub</strong><a class="contact-link" href="https://github.com/gsravya27" target="_blank" rel="noreferrer">github.com/gsravya27 ↗</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">© <span id="year"></span> Gullapalli Sravya · Built with curiosity.</div></footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
